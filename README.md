@@ -80,7 +80,8 @@ EnvelopeFollower/
 │   └── research/                          # Primary-source research notes
 ├── prompts/                               # 16 pre-Wayfinder hardware Session Traces (01–16) + README.md
 ├── reference/                             # Git submodule -> domesticmouse/EnvelopeFollowerWithSkewLimiter (164f50f)
-├── .agents/skills/                        # Agent skills (agy-brain-explorer + mattpocock/skills suite)
+├── .agents/plugins/                       # Agent plugins (agentsview-traces MCP server)
+├── .agents/skills/                        # Agent skills (mattpocock/skills suite)
 ├── .github/workflows/docs.yml             # Node.js 24 build, verifier & GitHub Pages deploy
 ├── EnvelopeFollower.webp                  # Original Hagiwo Sketch reference image
 ├── EVENT_ANNOUNCEMENT.md                  # Reusable announcement copy for live coding events
@@ -112,7 +113,7 @@ npm run typecheck && npm test && npm run build && npm run check -- --require-ref
 
 ## Evidence Trails & Standalone Notes
 
-- **Session Traces ([`prompts/README.md`](prompts/README.md)):** Stages 1–7 cite the `16` pre-Wayfinder exported transcripts (`01`–`16`), captured via [`.agents/skills/agy-brain-explorer/SKILL.md`](.agents/skills/agy-brain-explorer/SKILL.md).
+- **Session Traces ([`prompts/README.md`](prompts/README.md)):** Stages 1–7 cite the `16` pre-Wayfinder exported transcripts (`01`–`16`), originally exported from Antigravity sessions (replaced for ongoing trace inspection by [AgentsView](https://agentsview.io) via `.agents/plugins/agentsview-traces/`).
 - **Decision Trail (Public GitHub Record):** Stages 8–9 and this tutorial adaptation follow the public GitHub record:
   - Hardware planning map: [ENV / SKEW GitHub Pages Site & README Overhaul (`#4`)](https://github.com/domesticmouse/EnvelopeFollowerWithSkewLimiter/issues/4)
   - Hardware implementation spec: [ENV / SKEW GitHub Pages Site & README Overhaul — Implementation Specification (`#17`)](https://github.com/domesticmouse/EnvelopeFollowerWithSkewLimiter/issues/17)
